@@ -5,6 +5,7 @@ The are two types of scripts
 * [[scenario|Game-script]]
 ___
 **TODO**:
+* expand scripting
 * package data and load it inside game
 * make everything scalable like responsive design
 * better assets
