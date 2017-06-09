@@ -2,7 +2,7 @@
 The aim of **daiomen** is to provide a framework for story driven match-3 type games.  
 The are two types of scripts
 * [[dialogue|dialogue-script]]
-* [[scenario|scenario-script]]
+* [[scenario|Game-script]]
 ___
 **TODO**:
 * package data and load it inside game
